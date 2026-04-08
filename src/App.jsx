@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { API_BASE } from "./config";
+import { API_BASE } from "./config.js";
 import AddDriverForm from "./components/AddDriverForm";
 import AssignedDriver from "./components/AssignedDriver";
 import CompleteRideForm from "./components/CompleteRideForm";
